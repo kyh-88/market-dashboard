@@ -10,41 +10,41 @@
     {
       "id": "crwv_cds",
       "name": "CoreWeave 5Y CDS",
-      "value": 1155,
+      "value": 1314,
       "unit": "bp",
-      "date": "2026-11-06",
+      "date": "2026-11-25",
       "amber": 800,
       "red": 1289,
       "dir": 1,
       "pillar": "credit",
       "note": "Peaked ~1,289bp on 11/5; a new high = red, below 800bp = all clear",
-      "source": ""
+      "source": "https://seekingalpha.com/news/4676499-ai-credit-risk-mounts-as-cds-spreads-for-oracle-coreweave-hit-record-levels"
     },
     {
       "id": "crwv_bond",
       "name": "CoreWeave 2031/32 unsecured bond yield",
-      "value": 15.5,
+      "value": 17.91,
       "unit": "%",
-      "date": "2026-11",
+      "date": "2026-11-25",
       "amber": 16,
       "red": 18,
       "dir": 1,
       "pillar": "credit",
-      "note": "Above 18%, or bond price below 70",
-      "source": ""
+      "note": "Above 18%, or bond price below 70. 11/25: Oct-2031 notes at 74.23 cents (Tradeweb)",
+      "source": "https://www.roic.ai/news/coreweave-bonds-plunge-as-ai-financing-fears-mount-11-25-2026"
     },
     {
       "id": "orcl_cds",
       "name": "Oracle 5Y CDS",
-      "value": 300,
+      "value": 356,
       "unit": "bp",
-      "date": "2026-11",
+      "date": "2026-11-25",
       "amber": 300,
       "red": 400,
       "dir": 1,
       "pillar": "credit",
       "note": "Watch the trend: steady widening is the warning (400bp red line is provisional)",
-      "source": ""
+      "source": "https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/"
     },
     {
       "id": "ai_ig_gap",
@@ -75,15 +75,15 @@
     {
       "id": "h100_rent",
       "name": "H100 hourly rental",
-      "value": null,
+      "value": 3.93,
       "unit": "$/hr",
-      "date": "",
+      "date": "2026-11-23",
       "amber": 1.9,
       "red": 1.65,
       "dir": -1,
       "pillar": "credit",
       "note": "Below $1.65, collateral residual value heads toward zero",
-      "source": ""
+      "source": "https://getdeploying.com/gpu-price-index"
     }
   ],
   "checklist": [
@@ -150,6 +150,16 @@
   ],
   "calendar": [
     {
+      "date": "2026-11-23",
+      "event": "Nvidia board reinstated Jensen Huang as CEO (8-K, effective immediately); permanent-CEO search moot",
+      "approx": false
+    },
+    {
+      "date": "2026-12-01",
+      "event": "CoreWeave ~$4.5bn GPU-backed loan sale (Morgan Stanley/MUFG, Meta contract, Dalton GA) expected to launch this week — pricing is the GPU-loan read",
+      "approx": true
+    },
+    {
       "date": "2026-12-09",
       "event": "FOMC (a 25bp hike is priced)",
       "approx": false
@@ -167,12 +177,12 @@
     {
       "date": "2027-01-11",
       "event": "New Ohio governor takes office (data-center permitting)",
-      "approx": true
+      "approx": false
     },
     {
       "date": "2027-01-19",
       "event": "New Texas governor takes office (data-center permitting)",
-      "approx": true
+      "approx": false
     },
     {
       "date": "2027-01-27",
@@ -186,11 +196,6 @@
     },
     {
       "date": null,
-      "event": "Nvidia names a permanent CEO",
-      "approx": true
-    },
-    {
-      "date": null,
       "event": "OpenAI IPO",
       "approx": true
     },
@@ -200,9 +205,35 @@
       "approx": true
     }
   ],
-  "capex": [],
+  "capex": [
+    {
+      "co": "Microsoft",
+      "latest": "CY2026 ~$170B (trimmed from ~$175B on slipping third-party capacity deliveries); spend to accelerate in H1 2027",
+      "date": "2026-10-28"
+    },
+    {
+      "co": "Alphabet",
+      "latest": "2026 $195–205B; 2027 capex to 'increase significantly'",
+      "date": "2026-10-28"
+    },
+    {
+      "co": "Amazon",
+      "latest": "2026 ~$220B; 'meaningfully more' in 2027",
+      "date": "2026-10-29"
+    },
+    {
+      "co": "Meta",
+      "latest": "2026 $135–145B; 2027 guide on Q4 call",
+      "date": "2026-10-21"
+    },
+    {
+      "co": "Oracle",
+      "latest": "FY2027 (Jun 2026–May 2027) $90–95B",
+      "date": "2026-09-10"
+    }
+  ],
   "weekly_note": {
-    "date": "",
-    "text": ""
+    "date": "2026-11-29",
+    "text": "AI credit stress hit new highs this week: CoreWeave 5Y CDS reached a record ~1,314bp and its Oct-2031 bonds fell to ~74 cents (17.9% yield) on Nov 25, while Oracle CDS hit a record ~356bp, pushing CoreWeave CDS and bond yield past or near their red lines. Funding is shifting to secured channels: CoreWeave is relying on ~$9bn of customer prepayments and a ~$4.5bn GPU-backed bank loan expected to launch next week, whose pricing will show whether lenders still fund the chain. Offsetting signals: H100 rental prices remain firm (~$3.93/hr median, up ~30% YoY), Anthropic listed on Nov 19, and Nvidia reinstated Jensen Huang as CEO on Nov 23, removing a leadership overhang."
   }
 }
