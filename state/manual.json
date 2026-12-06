@@ -23,28 +23,28 @@
     {
       "id": "crwv_bond",
       "name": "CoreWeave 2031/32 unsecured bond yield",
-      "value": 17.91,
+      "value": 15.7,
       "unit": "%",
-      "date": "2026-11-25",
+      "date": "2026-12-02",
       "amber": 16,
       "red": 18,
       "dir": 1,
       "pillar": "credit",
-      "note": "Above 18%, or bond price below 70. 11/25: Oct-2031 notes at 74.23 cents (Tradeweb)",
-      "source": "https://www.roic.ai/news/coreweave-bonds-plunge-as-ai-financing-fears-mount-11-25-2026"
+      "note": "Above 18%, or bond price below 70. 12/2: 2032 notes ~15.7% yield per Bloomberg (11/25: Oct-2031 notes 74.23c / 17.91%)",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/coreweave-speeds-4-3-billion-182328590.html"
     },
     {
       "id": "orcl_cds",
       "name": "Oracle 5Y CDS",
-      "value": 356,
+      "value": 384.87,
       "unit": "bp",
-      "date": "2026-11-25",
+      "date": "2026-12-04",
       "amber": 300,
       "red": 400,
       "dir": 1,
       "pillar": "credit",
       "note": "Watch the trend: steady widening is the warning (400bp red line is provisional)",
-      "source": "https://www.disruptionbanking.com/2026/11/25/why-are-ai-credit-default-swaps-hitting-record-spreads/"
+      "source": "https://www.kotakneo.com/news/global-markets/oracles-five-year-cds-widens-to-a-record-high-of-384-87-bps-as-2031-bond-yield-hits-8-47-percent-on-openai-concerns/"
     },
     {
       "id": "ai_ig_gap",
@@ -62,15 +62,15 @@
     {
       "id": "gpu_loan",
       "name": "GPU-secured loan rate (new DDTL/ABS)",
-      "value": 10.5,
+      "value": 7.4,
       "unit": "%",
-      "date": "2026-11",
+      "date": "2026-12-03",
       "amber": 12,
       "red": 15,
       "dir": 1,
       "pillar": "credit",
-      "note": "Currently 9–12%; above 15% = refinancing chain breaks",
-      "source": ""
+      "note": "12/3: CoreWeave ~$4.35bn Meta-backed GPU DDTL priced at benchmark +300bp, ~7.4% (Baa1/A-, >2x covered); IG-rated, so a floor for non-IG GPU debt; above 15% = refinancing chain breaks",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/coreweave-shows-markets-open-chip-163401708.html"
     },
     {
       "id": "h100_rent",
@@ -138,8 +138,9 @@
     {
       "co": "OpenAI",
       "item": "Annualized revenue news and IPO timing (largest counterparty behind ORCL, CRWV and Nvidia's guarantees)",
-      "status": "pending",
-      "pillar": "monetize"
+      "status": "miss",
+      "pillar": "monetize",
+      "note": "~$50bn annualized revenue at end-Nov, roughly flat vs two months earlier and short of projections; fundraise cut to ~$20bn; no IPO date (WSJ via TechCrunch, 2026-12-04): https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     },
     {
       "co": "AI models",
@@ -150,19 +151,24 @@
   ],
   "calendar": [
     {
-      "date": "2026-11-23",
-      "event": "Nvidia board reinstated Jensen Huang as CEO (8-K, effective immediately); permanent-CEO search moot",
+      "date": "2026-12-03",
+      "event": "CoreWeave ~$4.35bn Meta-backed GPU loan priced (~7.4%, >2x oversubscribed) — secured channel still open",
       "approx": false
-    },
-    {
-      "date": "2026-12-01",
-      "event": "CoreWeave ~$4.5bn GPU-backed loan sale (Morgan Stanley/MUFG, Meta contract, Dalton GA) expected to launch this week — pricing is the GPU-loan read",
-      "approx": true
     },
     {
       "date": "2026-12-09",
       "event": "FOMC (a 25bp hike is priced)",
       "approx": false
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Broadcom Q4 FY2026 earnings (AI semis/custom-silicon read)",
+      "approx": false
+    },
+    {
+      "date": "2026-12-14",
+      "event": "Oracle Q2 FY2027 earnings (RPO, capex, OpenAI exposure; not yet confirmed by Oracle)",
+      "approx": true
     },
     {
       "date": "2026-12-15",
@@ -187,6 +193,11 @@
     {
       "date": "2027-01-27",
       "event": "Hyperscaler Q4 earnings and 2027 capex guidance (from late January)",
+      "approx": true
+    },
+    {
+      "date": "2027-02-24",
+      "event": "Anthropic Q4 2026 earnings (estimated)",
       "approx": true
     },
     {
@@ -233,7 +244,7 @@
     }
   ],
   "weekly_note": {
-    "date": "2026-11-29",
-    "text": "AI credit stress hit new highs this week: CoreWeave 5Y CDS reached a record ~1,314bp and its Oct-2031 bonds fell to ~74 cents (17.9% yield) on Nov 25, while Oracle CDS hit a record ~356bp, pushing CoreWeave CDS and bond yield past or near their red lines. Funding is shifting to secured channels: CoreWeave is relying on ~$9bn of customer prepayments and a ~$4.5bn GPU-backed bank loan expected to launch next week, whose pricing will show whether lenders still fund the chain. Offsetting signals: H100 rental prices remain firm (~$3.93/hr median, up ~30% YoY), Anthropic listed on Nov 19, and Nvidia reinstated Jensen Huang as CEO on Nov 23, removing a leadership overhang."
+    "date": "2026-12-06",
+    "text": "The secured GPU-funding channel held: CoreWeave's ~$4.35bn Meta-backed GPU loan priced Dec 3 at ~7.4% with orders over 2x, and its 2032 unsecured notes eased to ~15.7% yield from ~17.9% the week before. Stress moved to Oracle, whose 5Y CDS hit a record ~385bp on Dec 4 after reports that OpenAI's annualized revenue has stalled near $50bn, short of projections, with its fundraise cut to ~$20bn. That matters because OpenAI is the main counterparty behind Oracle, CoreWeave and Nvidia's guarantees; Oracle's Dec 14 earnings and the Dec 9 FOMC are next week's tests."
   }
 }
