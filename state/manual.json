@@ -23,28 +23,28 @@
     {
       "id": "crwv_bond",
       "name": "CoreWeave 2031/32 unsecured bond yield",
-      "value": 15.7,
+      "value": 14.78,
       "unit": "%",
-      "date": "2026-12-02",
+      "date": "2026-12-07",
       "amber": 16,
       "red": 18,
       "dir": 1,
       "pillar": "credit",
-      "note": "Above 18%, or bond price below 70. 12/2: 2032 notes ~15.7% yield per Bloomberg (11/25: Oct-2031 notes 74.23c / 17.91%)",
-      "source": "https://finance.yahoo.com/markets/stocks/articles/coreweave-speeds-4-3-billion-182328590.html"
+      "note": "Above 18%, or bond price below 70. 12/7: 9.625% 2032 notes opened at ~80.75 / ~14.78% yield after the $3bn Jane Street equity raise; 9.75% 2031 notes up ~3 pts to test 82 (from 74.25 / 17.92% on 11/24) per PitchBook",
+      "source": "https://pitchbook.com/news/articles/choosing-equity-over-more-debt-coreweave-raises-3b-to-continue-buildout"
     },
     {
       "id": "orcl_cds",
       "name": "Oracle 5Y CDS",
-      "value": 384.87,
+      "value": 399.7,
       "unit": "bp",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "amber": 300,
       "red": 400,
       "dir": 1,
       "pillar": "credit",
-      "note": "Watch the trend: steady widening is the warning (400bp red line is provisional)",
-      "source": "https://www.kotakneo.com/news/global-markets/oracles-five-year-cds-widens-to-a-record-high-of-384-87-bps-as-2031-bond-yield-hits-8-47-percent-on-openai-concerns/"
+      "note": "Watch the trend: steady widening is the warning (400bp red line is provisional). 12/7 record 399.7bp; CNBC said 'over 400bp' the same week",
+      "source": "https://tilt.now/news/story/2026-12-07-oracles-5-year-cds-hits-record-399-7-bps-as-ai-credit-risk-3rbzcbjeyqfnhebfyswvo6rs4"
     },
     {
       "id": "ai_ig_gap",
@@ -75,14 +75,14 @@
     {
       "id": "h100_rent",
       "name": "H100 hourly rental",
-      "value": 3.93,
+      "value": 3.72,
       "unit": "$/hr",
-      "date": "2026-11-23",
+      "date": "2026-12-07",
       "amber": 1.9,
       "red": 1.65,
       "dir": -1,
       "pillar": "credit",
-      "note": "Below $1.65, collateral residual value heads toward zero",
+      "note": "Below $1.65, collateral residual value heads toward zero. Week of 12/7: on-demand median of 53 providers $3.72 (from $3.93 on 11/23)",
       "source": "https://getdeploying.com/gpu-price-index"
     }
   ],
@@ -140,24 +140,25 @@
       "item": "Annualized revenue news and IPO timing (largest counterparty behind ORCL, CRWV and Nvidia's guarantees)",
       "status": "miss",
       "pillar": "monetize",
-      "note": "~$50bn annualized revenue at end-Nov, roughly flat vs two months earlier and short of projections; fundraise cut to ~$20bn; no IPO date (WSJ via TechCrunch, 2026-12-04): https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      "note": "~$50bn annualized revenue at end-Nov, flat vs two months earlier and ~20% below its internal Q4 target (WSJ, 2026-12-03); fundraise cut to ~$20bn at $1.25T; now targeting an IPO in 1H 2027 (Business Insider via StockAnalysis, 2026-12-12): https://stockanalysis.com/news/openai-aims-ipo-first-half-2027/"
     },
     {
       "co": "AI models",
       "item": "Another round of major API price cuts = price war intensifying",
       "status": "pending",
-      "pillar": "monetize"
+      "pillar": "monetize",
+      "note": "Mixed, not resolved: DeepSeek cut V4 Pro input price 58% on 2026-12-08, while Google let Gemini 4 coding-model launch discounts expire on 2026-12-01 (input price doubled): https://theinference.org/article/deepseek-cuts-v4-pro-input-prices-58-the-same-week-google-doubled-its-coding-model-input-prices"
     }
   ],
   "calendar": [
     {
-      "date": "2026-12-03",
-      "event": "CoreWeave ~$4.35bn Meta-backed GPU loan priced (~7.4%, >2x oversubscribed) — secured channel still open",
+      "date": "2026-12-07",
+      "event": "CoreWeave $3bn equity + warrants sold to Jane Street at $60 (closed 12/9); company says parent-level funding covered through 2027",
       "approx": false
     },
     {
       "date": "2026-12-09",
-      "event": "FOMC (a 25bp hike is priced)",
+      "event": "FOMC raised rates 25bp",
       "approx": false
     },
     {
@@ -167,8 +168,8 @@
     },
     {
       "date": "2026-12-14",
-      "event": "Oracle Q2 FY2027 earnings (RPO, capex, OpenAI exposure; not yet confirmed by Oracle)",
-      "approx": true
+      "event": "Oracle Q2 FY2027 earnings after the close (RPO, capex, OpenAI exposure; confirmed by Oracle)",
+      "approx": false
     },
     {
       "date": "2026-12-15",
@@ -196,6 +197,11 @@
       "approx": true
     },
     {
+      "date": "2027-01-27",
+      "event": "FOMC decision (Jan 26–27 meeting)",
+      "approx": false
+    },
+    {
       "date": "2027-02-24",
       "event": "Anthropic Q4 2026 earnings (estimated)",
       "approx": true
@@ -207,7 +213,7 @@
     },
     {
       "date": null,
-      "event": "OpenAI IPO",
+      "event": "OpenAI IPO (reportedly targeting 1H 2027)",
       "approx": true
     },
     {
@@ -244,7 +250,7 @@
     }
   ],
   "weekly_note": {
-    "date": "2026-12-06",
-    "text": "The secured GPU-funding channel held: CoreWeave's ~$4.35bn Meta-backed GPU loan priced Dec 3 at ~7.4% with orders over 2x, and its 2032 unsecured notes eased to ~15.7% yield from ~17.9% the week before. Stress moved to Oracle, whose 5Y CDS hit a record ~385bp on Dec 4 after reports that OpenAI's annualized revenue has stalled near $50bn, short of projections, with its fundraise cut to ~$20bn. That matters because OpenAI is the main counterparty behind Oracle, CoreWeave and Nvidia's guarantees; Oracle's Dec 14 earnings and the Dec 9 FOMC are next week's tests."
+    "date": "2026-12-13",
+    "text": "CoreWeave chose equity over more debt, selling $3bn of stock and warrants to Jane Street on Dec 7; its unsecured bonds rallied (2032 notes ~14.8% yield, from ~15.7%), but the stock fell about a sixth on the week as dilution worries hit neoclouds. Stress kept building at Oracle, whose 5Y CDS set another record near 400bp on Dec 7, at the provisional red line, ahead of Monday's Dec 14 earnings. OpenAI's ~$50bn revenue run-rate, about 20% below its own Q4 target, plus a Bloomberg Intelligence cut of ~40% to its neocloud capex forecast and the Fed's 25bp hike, keep the weakest links in the AI funding chain under pressure, even though H100 rents ($3.72/hr) remain far above distress levels."
   }
 }
