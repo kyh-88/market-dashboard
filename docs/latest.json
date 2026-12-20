@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20 10:10",
- "slot": "morning",
+ "updated": "2026-12-20 23:44",
+ "slot": "evening",
  "scenarios": {
   "A": 19.6,
-  "B": 55.1,
+  "B": 55.0,
   "C": 35.1,
   "D": 21.9
  },
@@ -13,7 +13,7 @@
   "credit": 41.11271358163475,
   "funding": 31.174900091552693,
   "policy": 70.65625,
-  "growth": 15.383881199538637,
+  "growth": 14.864850057670125,
   "internals": 56.24530990689698,
   "ai": 85.4603518372982,
   "asia": 78.01928960015641,
@@ -59,7 +59,7 @@
    "asof": "12/18"
   },
   "copper_gold": {
-   "value": -5.239598585817196,
+   "value": -4.060156136971294,
    "status": "green",
    "asof": "12/18"
   },
@@ -392,11 +392,9 @@
   }
  },
  "ai": {
-  "light": "red",
+  "light": "amber",
   "reasons": {
-   "credit": [
-    "CoreWeave 5Y CDS"
-   ],
+   "credit": [],
    "monetize": [
     "OpenAI: Annualized revenue news and IPO timing (…"
    ],
