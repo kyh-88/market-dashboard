@@ -10,41 +10,41 @@
     {
       "id": "crwv_cds",
       "name": "CoreWeave 5Y CDS",
-      "value": 1314,
+      "value": 1179.8,
       "unit": "bp",
-      "date": "2026-11-25",
+      "date": "2026-12-17",
       "amber": 800,
       "red": 1289,
       "dir": 1,
       "pillar": "credit",
-      "note": "Peaked ~1,289bp on 11/5; a new high = red, below 800bp = all clear",
-      "source": "https://seekingalpha.com/news/4676499-ai-credit-risk-mounts-as-cds-spreads-for-oracle-coreweave-hit-record-levels"
+      "note": "Peaked ~1,289bp on 11/5 (1,314bp on 11/25); a new high = red, below 800bp = all clear. 12/17: fell ~105bp in one session to ~1,180bp after the $4.3bn IG GPU loan closed",
+      "source": "https://theinference.org/article/credit-markets-cut-coreweave-s-default-risk-105-basis-points-in-a-day"
     },
     {
       "id": "crwv_bond",
       "name": "CoreWeave 2031/32 unsecured bond yield",
-      "value": 14.78,
+      "value": 15.46,
       "unit": "%",
-      "date": "2026-12-07",
+      "date": "2026-12-17",
       "amber": 16,
       "red": 18,
       "dir": 1,
       "pillar": "credit",
-      "note": "Above 18%, or bond price below 70. 12/7: 9.625% 2032 notes opened at ~80.75 / ~14.78% yield after the $3bn Jane Street equity raise; 9.75% 2031 notes up ~3 pts to test 82 (from 74.25 / 17.92% on 11/24) per PitchBook",
-      "source": "https://pitchbook.com/news/articles/choosing-equity-over-more-debt-coreweave-raises-3b-to-continue-buildout"
+      "note": "Above 18%, or bond price below 70. 12/17: 9.625% 2032 notes 78.68 / 15.46% YTW; 9.75% Oct-2031 notes 80.06 / 15.83%; 9% Feb-2031 notes 80.28 / 15.67% (from ~80.75 / 14.78% for the 2032s on 12/7)",
+      "source": "https://bondterminal.com/issuers/coreweave-inc"
     },
     {
       "id": "orcl_cds",
       "name": "Oracle 5Y CDS",
-      "value": 399.7,
+      "value": 360.4,
       "unit": "bp",
-      "date": "2026-12-07",
+      "date": "2026-12-17",
       "amber": 300,
       "red": 400,
       "dir": 1,
       "pillar": "credit",
-      "note": "Watch the trend: steady widening is the warning (400bp red line is provisional). 12/7 record 399.7bp; CNBC said 'over 400bp' the same week",
-      "source": "https://tilt.now/news/story/2026-12-07-oracles-5-year-cds-hits-record-399-7-bps-as-ai-credit-risk-3rbzcbjeyqfnhebfyswvo6rs4"
+      "note": "Watch the trend: steady widening is the warning (400bp red line is provisional). Record 399.7bp on 12/7; ~374bp after Q2 FY27 earnings (12/15); 360.4bp on 12/17",
+      "source": "https://theinference.org/article/credit-markets-cut-coreweave-s-default-risk-105-basis-points-in-a-day"
     },
     {
       "id": "ai_ig_gap",
@@ -75,14 +75,14 @@
     {
       "id": "h100_rent",
       "name": "H100 hourly rental",
-      "value": 3.72,
+      "value": 3.67,
       "unit": "$/hr",
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "amber": 1.9,
       "red": 1.65,
       "dir": -1,
       "pillar": "credit",
-      "note": "Below $1.65, collateral residual value heads toward zero. Week of 12/7: on-demand median of 53 providers $3.72 (from $3.93 on 11/23)",
+      "note": "Below $1.65, collateral residual value heads toward zero. Week of 12/14: on-demand median of 53 providers $3.67 (from $3.72 week of 12/7)",
       "source": "https://getdeploying.com/gpu-price-index"
     }
   ],
@@ -140,7 +140,7 @@
       "item": "Annualized revenue news and IPO timing (largest counterparty behind ORCL, CRWV and Nvidia's guarantees)",
       "status": "miss",
       "pillar": "monetize",
-      "note": "~$50bn annualized revenue at end-Nov, flat vs two months earlier and ~20% below its internal Q4 target (WSJ, 2026-12-03); fundraise cut to ~$20bn at $1.25T; now targeting an IPO in 1H 2027 (Business Insider via StockAnalysis, 2026-12-12): https://stockanalysis.com/news/openai-aims-ipo-first-half-2027/"
+      "note": "~$50bn annualized revenue at end-Nov, flat vs two months earlier and ~20% below its internal target (WSJ, 2026-12-03); WSJ (12/11) says November goals lagged in almost every segment; fundraise ~$20bn at $1.25T; executives discussing a public IPO filing as soon as late Feb 2027 and a spring listing (The Information via PYMNTS, 2026-12-16): https://www.pymnts.com/news/investment-tracker/ipo/2026/openai-weighs-february-filing-launch-spring-ipo/"
     },
     {
       "co": "AI models",
@@ -152,29 +152,9 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-07",
-      "event": "CoreWeave $3bn equity + warrants sold to Jane Street at $60 (closed 12/9); company says parent-level funding covered through 2027",
-      "approx": false
-    },
-    {
-      "date": "2026-12-09",
-      "event": "FOMC raised rates 25bp",
-      "approx": false
-    },
-    {
-      "date": "2026-12-09",
-      "event": "Broadcom Q4 FY2026 earnings (AI semis/custom-silicon read)",
-      "approx": false
-    },
-    {
       "date": "2026-12-14",
       "event": "Oracle Q2 FY2027 earnings after the close (RPO, capex, OpenAI exposure; confirmed by Oracle)",
       "approx": false
-    },
-    {
-      "date": "2026-12-15",
-      "event": "ERCOT data-center impact review report (mid-December)",
-      "approx": true
     },
     {
       "date": "2026-12-31",
@@ -213,7 +193,7 @@
     },
     {
       "date": null,
-      "event": "OpenAI IPO (reportedly targeting 1H 2027)",
+      "event": "OpenAI IPO (reportedly public filing as soon as late Feb 2027, listing in spring; not finalized)",
       "approx": true
     },
     {
@@ -247,10 +227,15 @@
       "co": "Oracle",
       "latest": "FY2027 (Jun 2026–May 2027) $90–95B",
       "date": "2026-09-10"
+    },
+    {
+      "co": "Oracle",
+      "latest": "FY2027 $90–95B reaffirmed at Q2 FY27 results; Q2 capex $30.8B (Q1 $28.5B); RPO $638B",
+      "date": "2026-12-14"
     }
   ],
   "weekly_note": {
-    "date": "2026-12-13",
-    "text": "CoreWeave chose equity over more debt, selling $3bn of stock and warrants to Jane Street on Dec 7; its unsecured bonds rallied (2032 notes ~14.8% yield, from ~15.7%), but the stock fell about a sixth on the week as dilution worries hit neoclouds. Stress kept building at Oracle, whose 5Y CDS set another record near 400bp on Dec 7, at the provisional red line, ahead of Monday's Dec 14 earnings. OpenAI's ~$50bn revenue run-rate, about 20% below its own Q4 target, plus a Bloomberg Intelligence cut of ~40% to its neocloud capex forecast and the Fed's 25bp hike, keep the weakest links in the AI funding chain under pressure, even though H100 rents ($3.72/hr) remain far above distress levels."
+    "date": "2026-12-20",
+    "text": "Credit stress in the AI funding chain eased this week: CoreWeave closed its $4.3bn investment-grade, Meta-backed GPU loan at ~7.4% on Dec 14, and its 5Y CDS fell about 105bp in a day to ~1,180bp on Dec 17, while Oracle's CDS slipped to ~360bp from its ~400bp record after Oracle beat on Q2, reaffirmed $90–95bn FY27 capex and said it is fully funded through FY2030. The relief is partial, since CoreWeave's unsecured bonds still trade near 79–80 cents (~15.5% yield) and Micron warned that data-center funding limits could trim 2027–28 memory demand. OpenAI's revenue remains flat near $50bn annualized even as it weighs a spring 2027 IPO, which keeps the largest counterparty behind Oracle, CoreWeave and Nvidia's guarantees the key risk; H100 rents edged down to $3.67/hr, still far above distress levels."
   }
 }
