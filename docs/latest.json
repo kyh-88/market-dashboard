@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 00:31",
+ "updated": "2026-12-27 10:44",
  "slot": "morning",
  "scenarios": {
   "A": 19.1,
@@ -34,7 +34,7 @@
    "asof": "12/25"
   },
   "stock_bond_corr": {
-   "value": -0.6609268480196533,
+   "value": -0.6609268480196532,
    "status": "green",
    "asof": "12/25"
   },
