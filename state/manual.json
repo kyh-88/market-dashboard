@@ -49,15 +49,15 @@
     {
       "id": "ai_ig_gap",
       "name": "AI IG bonds − other IG spread gap",
-      "value": 71,
+      "value": 81,
       "unit": "bp",
-      "date": "2026-11-05",
+      "date": "2026-12-17",
       "amber": 70,
       "red": 100,
       "dir": 1,
       "pillar": "credit",
-      "note": "11/5: AI IG 148bp vs other IG 77bp; a widening gap is the warning",
-      "source": ""
+      "note": "11/5: AI IG 148bp vs other IG 77bp. Mid-Dec (data through 12/17, reported 12/21): IG AI bond basket 166bp (record 169bp) vs comparable non-AI basket 85bp; AI junk 538bp vs non-AI 250bp. A widening gap is the warning",
+      "source": "https://www.tokenpost.com/news/business/79338"
     },
     {
       "id": "gpu_loan",
@@ -75,14 +75,14 @@
     {
       "id": "h100_rent",
       "name": "H100 hourly rental",
-      "value": 3.67,
+      "value": 3.72,
       "unit": "$/hr",
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "amber": 1.9,
       "red": 1.65,
       "dir": -1,
       "pillar": "credit",
-      "note": "Below $1.65, collateral residual value heads toward zero. Week of 12/14: on-demand median of 53 providers $3.67 (from $3.72 week of 12/7)",
+      "note": "Below $1.65, collateral residual value heads toward zero. Week of 12/21: on-demand median of 51 providers $3.72 (from $3.67 week of 12/14; down ~6% over 4 weeks)",
       "source": "https://getdeploying.com/gpu-price-index"
     }
   ],
@@ -147,15 +147,10 @@
       "item": "Another round of major API price cuts = price war intensifying",
       "status": "pending",
       "pillar": "monetize",
-      "note": "Mixed, not resolved: DeepSeek cut V4 Pro input price 58% on 2026-12-08, while Google let Gemini 4 coding-model launch discounts expire on 2026-12-01 (input price doubled): https://theinference.org/article/deepseek-cuts-v4-pro-input-prices-58-the-same-week-google-doubled-its-coding-model-input-prices"
+      "note": "Mixed, not resolved (no new cuts found through 12/27): DeepSeek cut V4 Pro input price 58% on 2026-12-08, while Google let Gemini 4 coding-model launch discounts expire on 2026-12-01 (input price doubled): https://theinference.org/article/deepseek-cuts-v4-pro-input-prices-58-the-same-week-google-doubled-its-coding-model-input-prices"
     }
   ],
   "calendar": [
-    {
-      "date": "2026-12-14",
-      "event": "Oracle Q2 FY2027 earnings after the close (RPO, capex, OpenAI exposure; confirmed by Oracle)",
-      "approx": false
-    },
     {
       "date": "2026-12-31",
       "event": "CoreWeave ~$4.4bn debt due by year-end",
@@ -235,7 +230,7 @@
     }
   ],
   "weekly_note": {
-    "date": "2026-12-20",
-    "text": "Credit stress in the AI funding chain eased this week: CoreWeave closed its $4.3bn investment-grade, Meta-backed GPU loan at ~7.4% on Dec 14, and its 5Y CDS fell about 105bp in a day to ~1,180bp on Dec 17, while Oracle's CDS slipped to ~360bp from its ~400bp record after Oracle beat on Q2, reaffirmed $90–95bn FY27 capex and said it is fully funded through FY2030. The relief is partial, since CoreWeave's unsecured bonds still trade near 79–80 cents (~15.5% yield) and Micron warned that data-center funding limits could trim 2027–28 memory demand. OpenAI's revenue remains flat near $50bn annualized even as it weighs a spring 2027 IPO, which keeps the largest counterparty behind Oracle, CoreWeave and Nvidia's guarantees the key risk; H100 rents edged down to $3.67/hr, still far above distress levels."
+    "date": "2026-12-27",
+    "text": "A quiet holiday week with no new hyperscaler capex guidance, Anthropic or OpenAI revenue reports, or capex cuts. The one notable credit datapoint is that investment-grade AI bonds traded around 166bp versus 85bp for comparable non-AI bonds in mid-December, a gap of about 81bp that is above the 70bp amber line and shows the AI risk premium in high-grade credit has not eased even as CoreWeave's CDS and stock rebounded after its $4.3bn Meta-backed loan. CoreWeave also announced a $6.1bn Mississippi data-center investment, adding to its funding needs before roughly $4.4bn of debt comes due around year-end, while H100 rents held steady at $3.72/hr, far above distress levels."
   }
 }
